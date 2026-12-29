@@ -1,2 +1,3 @@
 # Cs-Exercise
-Esercizi in linguaggio C#
+
+C# exercises and coursework organized by year and topic.
